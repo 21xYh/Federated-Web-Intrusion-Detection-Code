@@ -1,0 +1,12 @@
+working/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+data/*
+!data/README.md
+*.parquet
+*.npz
+*.pt
+*.pth
+*.pkl
